@@ -70,3 +70,7 @@ images/            logo.svg (own mark) + background photo (see credits)
 - No backend: no real account creation, password hashing, or email
   verification
 - No dark mode — would fight the fixed background photo
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
